@@ -62,7 +62,7 @@ classifiers = [
 aiohttp = ">=3.9.0b0"
 certifi = ">=2023.07.22"
 python = "^3.10"
-ujson = "^5.4.0"
+ujson = ">=5.4,<7.0"
 yarl = ">=1.9.2"
 
 [tool.poetry.group.dev.dependencies]
